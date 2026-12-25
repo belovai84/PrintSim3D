@@ -1,0 +1,1902 @@
+{
+  "PrintSim 3D v0.9 – montering och rörelsetest": {
+    "sv": "PrintSim 3D v1.4 RC – montering och rörelsetest",
+    "en": "PrintSim 3D v1.4 RC – assembly and motion analysis"
+  },
+  "Delar (markera den drivande delen före rotation)": {
+    "sv": "Delar (markera den drivande delen före rotation)",
+    "en": "Parts (select the driving part before rotation)"
+  },
+  "Importera STL": {
+    "sv": "Importera STL",
+    "en": "Import STL"
+  },
+  "Analysera alla delar": {
+    "sv": "Analysera alla delar",
+    "en": "Analyze all parts"
+  },
+  "Automontera vald del": {
+    "sv": "Automontera vald del",
+    "en": "Auto-assemble selected part"
+  },
+  "Montera flera delar": {
+    "sv": "Montera flera delar",
+    "en": "Assemble multiple parts"
+  },
+  "Simulera rotation": {
+    "sv": "Simulera rotation",
+    "en": "Simulate rotation"
+  },
+  "Pausa": {
+    "sv": "Pausa",
+    "en": "Pause"
+  },
+  "Återställ rörelse": {
+    "sv": "Återställ rörelse",
+    "en": "Reset motion"
+  },
+  "Använd monteringsplan": {
+    "sv": "Använd monteringsplan",
+    "en": "Apply assembly plan"
+  },
+  "Flerdelsexempel (4 delar)": {
+    "sv": "Flerdelsexempel (4 delar)",
+    "en": "Multi-part example (4 parts)"
+  },
+  "Kugghjulståg (3 delar)": {
+    "sv": "Kugghjulståg (3 delar)",
+    "en": "Gear train (3 parts)"
+  },
+  "Axel- och hålexempel": {
+    "sv": "Axel- och hålexempel",
+    "en": "Shaft and hole example"
+  },
+  "Identifiera axlar och hål": {
+    "sv": "Identifiera axlar och hål",
+    "en": "Identify shafts and holes"
+  },
+  "Tandräkning (experimentell)": {
+    "sv": "Tandräkning (experimentell)",
+    "en": "Tooth counting (experimental)"
+  },
+  "Montera dubbelspärr (exempel)": {
+    "sv": "Montera dubbelspärr (exempel)",
+    "en": "Assemble dual ratchet (example)"
+  },
+  "Rörelsetest (exempel)": {
+    "sv": "Rörelsetest (exempel)",
+    "en": "Motion test (example)"
+  },
+  "Visa normala färger": {
+    "sv": "Visa normala färger",
+    "en": "Show normal colors"
+  },
+  "Ångra automatisk montering": {
+    "sv": "Ångra automatisk montering",
+    "en": "Undo automatic assembly"
+  },
+  "Centrera vald del mot annan": {
+    "sv": "Centrera vald del mot annan",
+    "en": "Center selected part on another"
+  },
+  "Flytta XYZ (mm)": {
+    "sv": "Flytta XYZ (mm)",
+    "en": "Translate XYZ (mm)"
+  },
+  "Rotera XYZ (grader)": {
+    "sv": "Rotera XYZ (grader)",
+    "en": "Rotate XYZ (degrees)"
+  },
+  "Kontrollera ytkontakt": {
+    "sv": "Kontrollera ytkontakt",
+    "en": "Check surface contact"
+  },
+  "Rotera runt axel": {
+    "sv": "Rotera runt axel",
+    "en": "Rotate around axis"
+  },
+  "Testa rotation (två delar)": {
+    "sv": "Testa rotation (två delar)",
+    "en": "Test rotation (two parts)"
+  },
+  "Manuellt monteringstest": {
+    "sv": "Manuellt monteringstest",
+    "en": "Manual insertion test"
+  },
+  "Kontrollera kollision": {
+    "sv": "Kontrollera kollision",
+    "en": "Check collision"
+  },
+  "Testa montering automatiskt": {
+    "sv": "Testa montering automatiskt",
+    "en": "Test insertion automatically"
+  },
+  "Spara projekt": {
+    "sv": "Spara projekt",
+    "en": "Save project"
+  },
+  "Öppna projekt": {
+    "sv": "Öppna projekt",
+    "en": "Open project"
+  },
+  "Resultat": {
+    "sv": "Resultat",
+    "en": "Results"
+  },
+  "Testhistorik": {
+    "sv": "Testhistorik",
+    "en": "Test history"
+  },
+  "Importera STL-filer för att börja.": {
+    "sv": "Importera STL-filer för att börja.",
+    "en": "Import STL files to begin."
+  },
+  "Inget överlapp hittat": {
+    "sv": "Inget överlapp hittat",
+    "en": "No overlap found"
+  },
+  "Kollision hittad": {
+    "sv": "Kollision hittad",
+    "en": "Collision found"
+  },
+  "Ofullständigt": {
+    "sv": "Ofullständigt",
+    "en": "Incomplete"
+  },
+  "Avbrutet": {
+    "sv": "Avbrutet",
+    "en": "Aborted"
+  },
+  "Monteringsförslag": {
+    "sv": "Monteringsförslag",
+    "en": "Assembly proposal"
+  },
+  "Senast: {0}": {
+    "sv": "Senast: {0}",
+    "en": "Last test: {0}"
+  },
+  "Inga tester i denna session.": {
+    "sv": "Inga tester i denna session.",
+    "en": "No tests in this session."
+  },
+  "Testhistorik – nuvarande session": {
+    "sv": "Testhistorik – nuvarande session",
+    "en": "Test history – current session"
+  },
+  "Historik för provade positioner och projekt i denna session, inte ett intyg för den aktuella geometrin.": {
+    "sv": "Historik för provade positioner och projekt i denna session, inte ett intyg för den aktuella geometrin.",
+    "en": "History of tested positions and projects in this session, not a certificate for the current geometry."
+  },
+  "Spara testhistorik": {
+    "sv": "Spara testhistorik",
+    "en": "Save test history"
+  },
+  "Text (*.txt)": {
+    "sv": "Text (*.txt)",
+    "en": "Text (*.txt)"
+  },
+  "Spara resultat": {
+    "sv": "Spara resultat",
+    "en": "Save results"
+  },
+  "Stäng": {
+    "sv": "Stäng",
+    "en": "Close"
+  },
+  "Import error": {
+    "sv": "Importfel",
+    "en": "Import error"
+  },
+  "KOLLISION: rott = overlapp / ram runt berord del": {
+    "sv": "KOLLISION: rött = överlapp / ram runt berörd del",
+    "en": "COLLISION: red = overlap / bounding frame"
+  },
+  "{0} / {1}: {2:.6f} mm³": {
+    "sv": "{0} / {1}: {2:.6f} mm³",
+    "en": "{0} / {1}: {2:.6f} mm³"
+  },
+  "Transform": {
+    "sv": "Transformera",
+    "en": "Transform"
+  },
+  "X, Y, Z (comma separated)": {
+    "sv": "X, Y, Z (kommaseparerat)",
+    "en": "X, Y, Z (comma separated)"
+  },
+  "Invalid transform": {
+    "sv": "Ogiltig transformering",
+    "en": "Invalid transform"
+  },
+  "{0} / {1}: {2} contacts": {
+    "sv": "{0} / {1}: {2} kontakter",
+    "en": "{0} / {1}: {2} contacts"
+  },
+  "Triangle surface contacts": {
+    "sv": "Triangelkontakter",
+    "en": "Triangle surface contacts"
+  },
+  "Import at least two parts.": {
+    "sv": "Importera minst två delar.",
+    "en": "Import at least two parts."
+  },
+  "Axis rotation": {
+    "sv": "Axelrotation",
+    "en": "Axis rotation"
+  },
+  "Axis XYZ, pivot XYZ, degrees": {
+    "sv": "Axel XYZ, centrum XYZ, grader",
+    "en": "Axis XYZ, pivot XYZ, degrees"
+  },
+  "Error": {
+    "sv": "Fel",
+    "en": "Error"
+  },
+  "Sweep": {
+    "sv": "Rotationssvep",
+    "en": "Sweep"
+  },
+  "Import exactly two parts.": {
+    "sv": "Importera exakt två delar.",
+    "en": "Import exactly two parts."
+  },
+  "Axis A XYZ, pivot A XYZ, axis B XYZ, pivot B XYZ, signed ratio B/A, steps": {
+    "sv": "Axel A XYZ, centrum A XYZ, axel B XYZ, centrum B XYZ, teckenförsedd utväxling B/A, steg",
+    "en": "Axis A XYZ, pivot A XYZ, axis B XYZ, pivot B XYZ, signed ratio B/A, steps"
+  },
+  "Sampled contacts": {
+    "sv": "Kontakter i mätpunkterna",
+    "en": "Sampled contacts"
+  },
+  "Insertion": {
+    "sv": "Insättning",
+    "en": "Insertion"
+  },
+  "Import exactly two parts and select the moving part.": {
+    "sv": "Importera exakt två delar och markera den rörliga delen.",
+    "en": "Import exactly two parts and select the moving part."
+  },
+  "Axis XYZ, sample spacing (mm)": {
+    "sv": "Axel XYZ, mätsteg (mm)",
+    "en": "Axis XYZ, sample spacing (mm)"
+  },
+  "{0} sampled positions. {1} with surface contacts.\n": {
+    "sv": "{0} mätpunkter. {1} med ytkontakter.\n",
+    "en": "{0} sampled positions. {1} with surface contacts.\n"
+  },
+  "An internal contact-free region is separated from both ends by detected contacts. Straight insertion into that region is blocked in this alignment.": {
+    "sv": "En intern kontaktfri region skiljs från båda ändarna av kontakter. Rak insättning dit är blockerad i denna inriktning.",
+    "en": "An internal contact-free region is separated from both ends by detected contacts. Straight insertion into that region is blocked in this alignment."
+  },
+  "No isolated contact-free region detected. This does not establish assemblability.": {
+    "sv": "Ingen isolerad kontaktfri region hittades. Det bevisar inte monterbarhet.",
+    "en": "No isolated contact-free region detected. This does not establish assemblability."
+  },
+  "\nRed overlay: moving part at sampled offset {0:.2f} mm (not exact contact area).": {
+    "sv": "\nRöd markering: rörlig del vid förskjutning {0:.2f} mm (inte exakt kontaktyta).",
+    "en": "\nRed overlay: moving part at sampled offset {0:.2f} mm (not exact contact area)."
+  },
+  "Sampled insertion": {
+    "sv": "Insättning i mätpunkter",
+    "en": "Sampled insertion"
+  },
+  "\nSurface intersections only; no continuous collision, containment or force analysis.": {
+    "sv": "\nEndast ytskärningar; ingen kontinuerlig kollisions-, inneslutnings- eller kraftanalys.",
+    "en": "\nSurface intersections only; no continuous collision, containment or force analysis."
+  },
+  "Insertion error": {
+    "sv": "Insättningsfel",
+    "en": "Insertion error"
+  },
+  "Alla delar": {
+    "sv": "Alla delar",
+    "en": "All parts"
+  },
+  "Importera minst två delar.": {
+    "sv": "Importera minst två delar.",
+    "en": "Import at least two parts."
+  },
+  "{0} par kontrollerade. ": {
+    "sv": "{0} par kontrollerade. ",
+    "en": "{0} pairs checked. "
+  },
+  "Ingen volymöverlapp vid denna position.": {
+    "sv": "Ingen volymöverlapp vid denna position.",
+    "en": "No volume overlap in this position."
+  },
+  "{0} kollisionspar.\n": {
+    "sv": "{0} kollisionspar.\n",
+    "en": "{0} colliding pairs.\n"
+  },
+  "Statisk kollisionskontroll": {
+    "sv": "Statisk kollisionskontroll",
+    "en": "Static collision check"
+  },
+  "\nNoll volym är inte bevis på tillräckligt spel.": {
+    "sv": "\nNoll volym är inte bevis på tillräckligt spel.",
+    "en": "\nZero volume does not prove sufficient clearance."
+  },
+  "Analys avbruten": {
+    "sv": "Analys avbruten",
+    "en": "Analysis aborted"
+  },
+  "Ersätt monteringen?": {
+    "sv": "Ersätt monteringen?",
+    "en": "Replace assembly?"
+  },
+  "Exemplet ersätter de aktuella delarna. Spara först om du vill behålla dem.": {
+    "sv": "Exemplet ersätter de aktuella delarna. Spara först om du vill behålla dem.",
+    "en": "The example replaces the current parts. Save first if you want to keep them."
+  },
+  "Förinställd CAD-montering. Spärrens riktning och passform är inte verifierade.": {
+    "sv": "Förinställd CAD-montering. Spärrens riktning och passform är inte verifierade.",
+    "en": "Preset CAD assembly. Ratchet direction and fit have not been verified."
+  },
+  "Fel": {
+    "sv": "Fel",
+    "en": "Error"
+  },
+  "Exempel: Ø6 mm axel och Ø6,4 mm hål, axeln ligger snett åt sidan. Välj Automontera vald del och sedan Hitta monteringsförslag.": {
+    "sv": "Exempel: Ø6 mm axel och Ø6,4 mm hål, axeln ligger snett åt sidan. Välj Automontera vald del och sedan Hitta monteringsförslag.",
+    "en": "Example: Ø6 mm shaft and Ø6.4 mm hole, shaft tilted to the side. Select Auto-assemble selected part and Find assembly proposals."
+  },
+  "{0} | centrum {1} | riktning {2}": {
+    "sv": "{0} | centrum {1} | riktning {2}",
+    "en": "{0} | center {1} | direction {2}"
+  },
+  "Ingen komplett rund axel- eller hålyta hittades. Delar med D-form, gängor eller partiella bågar kan missas.": {
+    "sv": "Ingen komplett rund axel- eller hålyta hittades. Delar med D-form, gängor eller partiella bågar kan missas.",
+    "en": "No complete circular shaft or hole surface found. D-shapes, threads and partial arcs may be missed."
+  },
+  "{0} runda ytor hittade.\n": {
+    "sv": "{0} runda ytor hittade.\n",
+    "en": "{0} circular surfaces found.\n"
+  },
+  "Identifiering avbruten": {
+    "sv": "Identifiering avbruten",
+    "en": "Identification aborted"
+  },
+  "{0} periodiska tänder/lober; uppskattad modul {1:.3f} mm": {
+    "sv": "{0} periodiska tänder/lober; uppskattad modul {1:.3f} mm",
+    "en": "{0} periodic teeth/lobes; estimated module {1:.3f} mm"
+  },
+  "ingen tillräckligt tydlig rak tandprofil": {
+    "sv": "ingen tillräckligt tydlig rak tandprofil",
+    "en": "no sufficiently clear spur tooth profile"
+  },
+  "Om direkt utvändigt ingrepp {0} → {1}: föreslagen utväxling {2:.6g}": {
+    "sv": "Om direkt utvändigt ingrepp {0} → {1}: föreslagen utväxling {2:.6g}",
+    "en": "For direct external engagement {0} → {1}: proposed ratio {2:.6g}"
+  },
+  "\nIngen verifiering av involutprofil, modul, centrumavstånd eller ingrepp. Kronhjul stöds inte.": {
+    "sv": "\nIngen verifiering av involutprofil, modul, centrumavstånd eller ingrepp. Kronhjul stöds inte.",
+    "en": "\nInvolute profile, module, center distance and engagement are not verified. Crown gears are not supported."
+  },
+  "EXPERIMENTELL TANDRÄKNING\n": {
+    "sv": "EXPERIMENTELL TANDRÄKNING\n",
+    "en": "EXPERIMENTAL TOOTH COUNT\n"
+  },
+  "Tandprofiler": {
+    "sv": "Tandprofiler",
+    "en": "Tooth profiles"
+  },
+  "Tandräkning avbruten": {
+    "sv": "Tandräkning avbruten",
+    "en": "Tooth counting aborted"
+  },
+  "Automontering": {
+    "sv": "Automontering",
+    "en": "Auto-assembly"
+  },
+  "Importera minst två delar och markera den del som ska flyttas.": {
+    "sv": "Importera minst två delar och markera den del som ska flyttas.",
+    "en": "Import at least two parts and select the part to move."
+  },
+  "Förhandsvisning – ursprunglig montering ändras först när du använder förslaget.": {
+    "sv": "Förhandsvisning – ursprunglig montering ändras först när du använder förslaget.",
+    "en": "Preview – original assembly is unchanged until you apply the proposal."
+  },
+  "Kollision i den slutliga STL-transformen. Monteringen ändrades inte.": {
+    "sv": "Kollision i den slutliga STL-transformen. Monteringen ändrades inte.",
+    "en": "Collision in the final STL transform. Assembly unchanged."
+  },
+  "Monteringen inte ändrad": {
+    "sv": "Monteringen inte ändrad",
+    "en": "Assembly not changed"
+  },
+  "Monteringsförslag placerat: {0} mot {1}.\nMinsta geometriska diametrala spel: {2:.3f} mm.\nIngen volymöverlapp längs minst en provad insättningsväg i mätpunkterna. Kontrollera alla delar och testa rotation innan utskrift.": {
+    "sv": "Monteringsförslag placerat: {0} mot {1}.\nMinsta geometriska diametrala spel: {2:.3f} mm.\nIngen volymöverlapp längs minst en provad insättningsväg i mätpunkterna. Kontrollera alla delar och testa rotation innan utskrift.",
+    "en": "Assembly proposal placed: {0} against {1}.\nMinimum geometric diametral clearance: {2:.3f} mm.\nNo volume overlap along at least one sampled insertion path. Check all parts and test rotation before printing."
+  },
+  "Ångra": {
+    "sv": "Ångra",
+    "en": "Undo"
+  },
+  "Projektet har ändrats efter monteringen. Ingen ändring gjordes.": {
+    "sv": "Projektet har ändrats efter monteringen. Ingen ändring gjordes.",
+    "en": "Project changed after assembly. No change made."
+  },
+  "Flerdelsmontering ångrad.": {
+    "sv": "Flerdelsmontering ångrad.",
+    "en": "Multi-part assembly undone."
+  },
+  "Ingen automatisk montering att ångra.": {
+    "sv": "Ingen automatisk montering att ångra.",
+    "en": "No automatic assembly to undo."
+  },
+  "Delen har ändrats sedan monteringen; tidigare placering återställs inte.": {
+    "sv": "Delen har ändrats sedan monteringen; tidigare placering återställs inte.",
+    "en": "Part changed since assembly; earlier placement will not be restored."
+  },
+  "Automatisk montering ångrad.": {
+    "sv": "Automatisk montering ångrad.",
+    "en": "Automatic assembly undone."
+  },
+  "Referensdel": {
+    "sv": "Referensdel",
+    "en": "Reference part"
+  },
+  "Centrera mot": {
+    "sv": "Centrera mot",
+    "en": "Center on"
+  },
+  "Axel": {
+    "sv": "Axel",
+    "en": "Axis"
+  },
+  "Behåll position längs": {
+    "sv": "Behåll position längs",
+    "en": "Keep position along"
+  },
+  "Centreringsförslag från ytterkonturer. Kontrollera passform med Analysera alla delar.": {
+    "sv": "Centreringsförslag från ytterkonturer. Kontrollera passform med Analysera alla delar.",
+    "en": "Centering proposal from outer bounds. Check fit with Analyze all parts."
+  },
+  "Exempel kunde inte laddas": {
+    "sv": "Exempel kunde inte laddas",
+    "en": "Example could not be loaded"
+  },
+  "Fyra delar. Axeln är fast bas; välj Montera flera delar → Hitta monteringsordning → Spela monteringsordning.": {
+    "sv": "Fyra delar. Axeln är fast bas; välj Montera flera delar → Hitta monteringsordning → Spela monteringsordning.",
+    "en": "Four parts. The shaft is the fixed base; choose Assemble multiple parts → Find assembly order → Play assembly order."
+  },
+  "Tre provkugghjul: 24–36–24 tänder. Markera första, Simulera rotation → Koppla kugghjulståg automatiskt → bekräfta → Starta test. Modellerna är avsedda för simulering, inte utskriftsråd.": {
+    "sv": "Tre provkugghjul: 24–36–24 tänder. Markera första, Simulera rotation → Koppla kugghjulståg automatiskt → bekräfta → Starta test. Modellerna är avsedda för simulering, inte utskriftsråd.",
+    "en": "Three test gears: 24–36–24 teeth. Select the first, Simulate rotation → Auto-couple gear train → confirm → Start test. Models are for simulation, not printing advice."
+  },
+  "Importera 2–8 delar. Markera den del som ska vara fast bas.": {
+    "sv": "Importera 2–8 delar. Markera den del som ska vara fast bas.",
+    "en": "Import 2–8 parts. Select the fixed base part."
+  },
+  "Monteringsordning": {
+    "sv": "Monteringsordning",
+    "en": "Assembly order"
+  },
+  "{0}/{1} delar, {2} referenskontroller. ": {
+    "sv": "{0}/{1} delar, {2} referenskontroller. ",
+    "en": "{0}/{1} parts, {2} reference checks. "
+  },
+  "Komplett geometriskt förslag.": {
+    "sv": "Komplett geometriskt förslag.",
+    "en": "Complete geometric proposal."
+  },
+  "Ofullständig plan.": {
+    "sv": "Ofullständig plan.",
+    "en": "Incomplete plan."
+  },
+  "Förhandsvisning steg {0}/{1} – {2}\nTestad position {3}/{4}. Oplacerade delar visas inte.\nInga ändringar sparade.": {
+    "sv": "Förhandsvisning steg {0}/{1} – {2}\nTestad position {3}/{4}. Oplacerade delar visas inte.\nInga ändringar sparade.",
+    "en": "Preview step {0}/{1} – {2}\nTested position {3}/{4}. Unplaced parts are hidden.\nNo changes saved."
+  },
+  "FÖRHANDSVISNING KLAR – {0}/{1} delar. ": {
+    "sv": "FÖRHANDSVISNING KLAR – {0}/{1} delar. ",
+    "en": "PREVIEW COMPLETE – {0}/{1} parts. "
+  },
+  "Klicka Använd monteringsplan för att spara placeringarna.": {
+    "sv": "Klicka Använd monteringsplan för att spara placeringarna.",
+    "en": "Click Apply assembly plan to save placements."
+  },
+  "Ofullständig plan. Återställ för att prova på nytt.": {
+    "sv": "Ofullständig plan. Återställ för att prova på nytt.",
+    "en": "Incomplete plan. Reset to try again."
+  },
+  "Monteringsanimation": {
+    "sv": "Monteringsanimation",
+    "en": "Assembly animation"
+  },
+  "Förhandsvisning avbruten: ": {
+    "sv": "Förhandsvisning avbruten: ",
+    "en": "Preview aborted: "
+  },
+  "Slutkontroll hittade överlapp. Inga delar flyttades.": {
+    "sv": "Slutkontroll hittade överlapp. Inga delar flyttades.",
+    "en": "Final check found overlap. No parts moved."
+  },
+  "MONTERINGSFÖRSLAG PLACERAT – {0}/{1} delar. Ingen volymöverlapp i slutläget.\nKontrollera avsedd placering, spel och funktion före utskrift.": {
+    "sv": "MONTERINGSFÖRSLAG PLACERAT – {0}/{1} delar. Ingen volymöverlapp i slutläget.\nKontrollera avsedd placering, spel och funktion före utskrift.",
+    "en": "ASSEMBLY PROPOSAL PLACED – {0}/{1} parts. No volume overlap in final position.\nCheck intended placement, clearance and function before printing."
+  },
+  "Montering": {
+    "sv": "Montering",
+    "en": "Assembly"
+  },
+  "Montering avbruten": {
+    "sv": "Montering avbruten",
+    "en": "Assembly aborted"
+  },
+  "Exempel: välj motorarmen, Simulera rotation, välj Z som axel och behåll centrum 0,0,0. En arm ska träffa ett fast hinder.": {
+    "sv": "Exempel: välj motorarmen, Simulera rotation, välj Z som axel och behåll centrum 0,0,0. En arm ska träffa ett fast hinder.",
+    "en": "Example: select motor arm, Simulate rotation, choose Z axis and center 0,0,0. An arm should hit a fixed obstacle."
+  },
+  "Fortsätt": {
+    "sv": "Fortsätt",
+    "en": "Resume"
+  },
+  "Rotation": {
+    "sv": "Rotation",
+    "en": "Rotation"
+  },
+  "Markera den drivande delen i listan.": {
+    "sv": "Markera den drivande delen i listan.",
+    "en": "Select the driving part in the list."
+  },
+  "Rörelsetest kunde inte starta": {
+    "sv": "Rörelsetest kunde inte starta",
+    "en": "Motion test could not start"
+  },
+  "Motorvinkel {0:.2f}° | Mätpunkt {1}/{2} | {3} delpar": {
+    "sv": "Motorvinkel {0:.2f}° | Mätpunkt {1}/{2} | {3} delpar",
+    "en": "Motor angle {0:.2f}° | Sample {1}/{2} | {3} part pairs"
+  },
+  "\nRött visar volymöverlapp. Återställ för att ändra monteringen.": {
+    "sv": "\nRött visar volymöverlapp. Återställ för att ändra monteringen.",
+    "en": "\nRed shows volume overlap. Reset to change the assembly."
+  },
+  "STOPP – ": {
+    "sv": "STOPP – ",
+    "en": "STOP – "
+  },
+  "kollision redan vid start": {
+    "sv": "kollision redan vid start",
+    "en": "collision at start"
+  },
+  "kollision upptäckt": {
+    "sv": "kollision upptäckt",
+    "en": "collision detected"
+  },
+  "\nInte garanti för passform eller funktion.": {
+    "sv": "\nInte garanti för passform eller funktion.",
+    "en": "\nNot a guarantee of fit or function."
+  },
+  "TEST KLART – ingen volymöverlapp i kontrollerade mätpunkter.\n": {
+    "sv": "TEST KLART – ingen volymöverlapp i kontrollerade mätpunkter.\n",
+    "en": "TEST COMPLETE – no volume overlap at checked samples.\n"
+  },
+  "\nMålhastighet {0:g} rpm (kan gå långsammare).": {
+    "sv": "\nMålhastighet {0:g} rpm (kan gå långsammare).",
+    "en": "\nTarget speed {0:g} rpm (may run slower)."
+  },
+  "Kör – ingen volymöverlapp hittills.\n": {
+    "sv": "Kör – ingen volymöverlapp hittills.\n",
+    "en": "Running – no volume overlap so far.\n"
+  },
+  "Rörelsetest avbrutet": {
+    "sv": "Rörelsetest avbrutet",
+    "en": "Motion test aborted"
+  },
+  "TEST AVBRUTET – inget godkänt resultat.\n": {
+    "sv": "TEST AVBRUTET – inget godkänt resultat.\n",
+    "en": "TEST ABORTED – no passing result.\n"
+  },
+  "Monteringsanimation pausad.": {
+    "sv": "Monteringsanimation pausad.",
+    "en": "Assembly animation paused."
+  },
+  "Pausad. Fortsätt eller återställ rörelsen.": {
+    "sv": "Pausad. Fortsätt eller återställ rörelsen.",
+    "en": "Paused. Resume or reset motion."
+  },
+  "Importera två delar och markera den rörliga delen.": {
+    "sv": "Importera två delar och markera den rörliga delen.",
+    "en": "Import two parts and select the moving part."
+  },
+  "{0}: {1}/{2} positioner överlappar; {3} fria positioner mellan hinder.": {
+    "sv": "{0}: {1}/{2} positioner överlappar; {3} fria positioner mellan hinder.",
+    "en": "{0}: {1}/{2} positions overlap; {3} free positions between obstacles."
+  },
+  "Monteringsanalys": {
+    "sv": "Monteringsanalys",
+    "en": "Assembly analysis"
+  },
+  "\nSteg 0,25 mm. Endast raka förflyttningar; ingen garanti för monterbarhet.": {
+    "sv": "\nSteg 0,25 mm. Endast raka förflyttningar; ingen garanti för monterbarhet.",
+    "en": "\nStep 0.25 mm. Straight paths only; no guarantee of assemblability."
+  },
+  "Save": {
+    "sv": "Spara",
+    "en": "Save"
+  },
+  "Open": {
+    "sv": "Öppna",
+    "en": "Open"
+  },
+  "Open error": {
+    "sv": "Öppningsfel",
+    "en": "Open error"
+  },
+  "Rotationssimulering": {
+    "sv": "Rotationssimulering",
+    "en": "Rotation simulation"
+  },
+  "Den markerade delen är motorn (1×). Övriga delar står still om utväxlingen är 0. Sätt t.ex. −0,5 för ett hjul som ska rotera åt motsatt håll med halva hastigheten. Axlar och centrum är förslag – kontrollera dem.": {
+    "sv": "Den markerade delen är motorn (1×). Övriga delar står still om utväxlingen är 0. Sätt t.ex. −0,5 för ett hjul som ska rotera åt motsatt håll med halva hastigheten. Axlar och centrum är förslag – kontrollera dem.",
+    "en": "The selected part is the motor (1×). Other parts are stationary at ratio 0. Use e.g. −0.5 for a gear turning at half speed in the opposite direction. Axes and centers are suggestions – verify them."
+  },
+  "Del": {
+    "sv": "Del",
+    "en": "Part"
+  },
+  "Utväxling": {
+    "sv": "Utväxling",
+    "en": "Ratio"
+  },
+  "Rotationscentrum XYZ (mm)": {
+    "sv": "Rotationscentrum XYZ (mm)",
+    "en": "Rotation center XYZ (mm)"
+  },
+  " (motor)": {
+    "sv": " (motor)",
+    "en": " (motor)"
+  },
+  "Geometri": {
+    "sv": "Geometri",
+    "en": "Geometry"
+  },
+  "Föreslå utväxling från tandprofiler (experimentell)": {
+    "sv": "Föreslå utväxling från tandprofiler (experimentell)",
+    "en": "Suggest ratio from tooth profiles (experimental)"
+  },
+  "Koppla kugghjulståg automatiskt (experimentell)": {
+    "sv": "Koppla kugghjulståg automatiskt (experimentell)",
+    "en": "Auto-couple gear train (experimental)"
+  },
+  "Framåt (+)": {
+    "sv": "Framåt (+)",
+    "en": "Forward (+)"
+  },
+  "Bakåt (−)": {
+    "sv": "Bakåt (−)",
+    "en": "Reverse (−)"
+  },
+  "Hastighet (mål)": {
+    "sv": "Hastighet (mål)",
+    "en": "Speed (target)"
+  },
+  "Max vinkelsteg/del": {
+    "sv": "Max vinkelsteg/del",
+    "en": "Max angle step/part"
+  },
+  "Motorvarv": {
+    "sv": "Motorvarv",
+    "en": "Motor revolutions"
+  },
+  "Riktning": {
+    "sv": "Riktning",
+    "en": "Direction"
+  },
+  "Alla delpar kontrolleras i varje mätpunkt. Testet stannar vid volymöverlapp; det kan gå långsammare än vald RPM och kan missa kollisioner mellan mätpunkterna. Ingen kraft- eller friktionsmodell.": {
+    "sv": "Alla delpar kontrolleras i varje mätpunkt. Testet stannar vid volymöverlapp; det kan gå långsammare än vald RPM och kan missa kollisioner mellan mätpunkterna. Ingen kraft- eller friktionsmodell.",
+    "en": "All part pairs are checked at each sample. Test stops at volume overlap; it may run slower than target RPM and miss collisions between samples. No force or friction model."
+  },
+  "Starta test": {
+    "sv": "Starta test",
+    "en": "Start test"
+  },
+  "Avbryt": {
+    "sv": "Avbryt",
+    "en": "Cancel"
+  },
+  "Följande kugghjul": {
+    "sv": "Följande kugghjul",
+    "en": "Follower gear"
+  },
+  "Välj följare för en direkt utvändig kugghjulskoppling": {
+    "sv": "Välj följare för en direkt utvändig kugghjulskoppling",
+    "en": "Choose follower for a direct external gear mesh"
+  },
+  "Ingen säker tandprofil": {
+    "sv": "Ingen säker tandprofil",
+    "en": "No reliable tooth profile"
+  },
+  "Kunde inte känna igen en jämnt upprepad rak ytterprofil på båda delarna. Ange kända tandantal/utväxling manuellt.": {
+    "sv": "Kunde inte känna igen en jämnt upprepad rak ytterprofil på båda delarna. Ange kända tandantal/utväxling manuellt.",
+    "en": "Could not identify an evenly repeated spur profile on both parts. Enter known tooth counts/ratio manually."
+  },
+  "Icke-parallella axlar": {
+    "sv": "Icke-parallella axlar",
+    "en": "Non-parallel axes"
+  },
+  "Tandprofiler: {0} och {1}. Geometrin har inte parallella axlar. Montera först; ingen utväxling ändrad.": {
+    "sv": "Tandprofiler: {0} och {1}. Geometrin har inte parallella axlar. Montera först; ingen utväxling ändrad.",
+    "en": "Tooth profiles: {0} and {1}. Geometry does not have parallel axes. Assemble first; no ratio changed."
+  },
+  "Identifierade upprepningar: {0} och {1}. Föreslagen utväxling för direkt utvändiga parallella kugghjul: {2:.6g}.\nCentrumavstånd {3:.3f} mm (grovt uppskattat nominellt {4:.3f} mm).\nTandprofilen, rätt modul, faktisk kontakt och centrumavstånd är INTE verifierade. Vill du använda den föreskrivna utväxlingen och de hittade axlarna?": {
+    "sv": "Identifierade upprepningar: {0} och {1}. Föreslagen utväxling för direkt utvändiga parallella kugghjul: {2:.6g}.\nCentrumavstånd {3:.3f} mm (grovt uppskattat nominellt {4:.3f} mm).\nTandprofilen, rätt modul, faktisk kontakt och centrumavstånd är INTE verifierade. Vill du använda den föreskrivna utväxlingen och de hittade axlarna?",
+    "en": "Identified repeats: {0} and {1}. Suggested ratio for direct external parallel gears: {2:.6g}.\nCenter distance {3:.3f} mm (rough nominal estimate {4:.3f} mm).\nTooth profile, actual module, contact and center distance are NOT verified. Use the prescribed ratio and identified axes?"
+  },
+  "Bekräfta utväxlingsförslag": {
+    "sv": "Bekräfta utväxlingsförslag",
+    "en": "Confirm ratio proposal"
+  },
+  "Utväxlingsförslag avbrutet": {
+    "sv": "Utväxlingsförslag avbrutet",
+    "en": "Ratio proposal aborted"
+  },
+  "Motstridiga kopplingar": {
+    "sv": "Motstridiga kopplingar",
+    "en": "Conflicting links"
+  },
+  "Kandidatkopplingarna ger motstridiga rotationsförhållanden. Ingen ändring gjordes.": {
+    "sv": "Kandidatkopplingarna ger motstridiga rotationsförhållanden. Ingen ändring gjordes.",
+    "en": "Candidate links imply conflicting ratios. No changes made."
+  },
+  "Inga anslutna kugghjul": {
+    "sv": "Inga anslutna kugghjul",
+    "en": "No connected gears"
+  },
+  "Inga andra identifierade raka ytterprofiler har tillräckligt nära parallella axlar, moduluppskattning och centrumavstånd.": {
+    "sv": "Inga andra identifierade raka ytterprofiler har tillräckligt nära parallella axlar, moduluppskattning och centrumavstånd.",
+    "en": "No other identified spur profiles have sufficiently close parallel axes, estimated module and center distance."
+  },
+  "Utväxling utanför intervallet": {
+    "sv": "Utväxling utanför intervallet",
+    "en": "Ratio outside range"
+  },
+  "En utväxling ligger utanför tillåtet intervall (±20).": {
+    "sv": "En utväxling ligger utanför tillåtet intervall (±20).",
+    "en": "A ratio is outside the permitted range (±20)."
+  },
+  "{0}: {1} tänder, {2:+.6g}×": {
+    "sv": "{0}: {1} tänder, {2:+.6g}×",
+    "en": "{0}: {1} teeth, {2:+.6g}×"
+  },
+  "{0} ↔ {1}: centrum {2:.3f} mm (uppskattat {3:.3f})": {
+    "sv": "{0} ↔ {1}: centrum {2:.3f} mm (uppskattat {3:.3f})",
+    "en": "{0} ↔ {1}: center {2:.3f} mm (estimated {3:.3f})"
+  },
+  "\n\nIngen verifiering av tandingrepp eller fas. Vill du använda dessa föreskrivna hastigheter? Övriga delar blir fasta. Testa kollision under rotation.": {
+    "sv": "\n\nIngen verifiering av tandingrepp eller fas. Vill du använda dessa föreskrivna hastigheter? Övriga delar blir fasta. Testa kollision under rotation.",
+    "en": "\n\nNo verification of tooth engagement or phase. Use these prescribed speeds? Other parts become fixed. Check collisions during rotation."
+  },
+  "Identifierade kandidatkopplingar:\n": {
+    "sv": "Identifierade kandidatkopplingar:\n",
+    "en": "Identified candidate links:\n"
+  },
+  "Bekräfta kugghjulståg": {
+    "sv": "Bekräfta kugghjulståg",
+    "en": "Confirm gear train"
+  },
+  "Kugghjulståg avbrutet": {
+    "sv": "Kugghjulståg avbrutet",
+    "en": "Gear train aborted"
+  },
+  "Kontrollera inställningarna": {
+    "sv": "Kontrollera inställningarna",
+    "en": "Check settings"
+  },
+  "Ej kontrollerad": {
+    "sv": "Ej kontrollerad",
+    "en": "Not checked"
+  },
+  "Fri i mätpunkterna": {
+    "sv": "Fri i mätpunkterna",
+    "en": "Free at samples"
+  },
+  "Blockerad": {
+    "sv": "Blockerad",
+    "en": "Blocked"
+  },
+  "För långt test": {
+    "sv": "För långt test",
+    "en": "Test too long"
+  },
+  "Automatisk montering – rund axel och hål": {
+    "sv": "Automatisk montering – rund axel och hål",
+    "en": "Automatic assembly – circular shaft and hole"
+  },
+  "Rörlig del: {0}. Välj vilken fast del den ska monteras mot. Programmet letar efter runda axel- och hålytor, provar båda riktningarna och kontrollerar vägen in mot alla övriga delar.": {
+    "sv": "Rörlig del: {0}. Välj vilken fast del den ska monteras mot. Programmet letar efter runda axel- och hålytor, provar båda riktningarna och kontrollerar vägen in mot alla övriga delar.",
+    "en": "Moving part: {0}. Choose the fixed part to assemble against. The program detects circular shaft and hole surfaces, tries both directions and checks insertion against other parts."
+  },
+  "Fast referensdel": {
+    "sv": "Fast referensdel",
+    "en": "Fixed reference part"
+  },
+  "Min. diametralt spel": {
+    "sv": "Min. diametralt spel",
+    "en": "Min. diametral clearance"
+  },
+  "Max. diameterdifferens": {
+    "sv": "Max. diameterdifferens",
+    "en": "Max. diameter difference"
+  },
+  "Mätsteg längs axeln": {
+    "sv": "Mätsteg längs axeln",
+    "en": "Sample step along axis"
+  },
+  "Hitta monteringsförslag": {
+    "sv": "Hitta monteringsförslag",
+    "en": "Find assembly proposals"
+  },
+  "Spel är ett valt geometriskt krav, inte en garanterad skrivartolerans.": {
+    "sv": "Spel är ett valt geometriskt krav, inte en garanterad skrivartolerans.",
+    "en": "Clearance is a chosen geometric requirement, not a guaranteed printer tolerance."
+  },
+  "Rörlig yta": {
+    "sv": "Rörlig yta",
+    "en": "Moving surface"
+  },
+  "Fast yta": {
+    "sv": "Fast yta",
+    "en": "Fixed surface"
+  },
+  "Diam. spel (min.)": {
+    "sv": "Diam. spel (min.)",
+    "en": "Diam. clearance (min.)"
+  },
+  "Överlapp": {
+    "sv": "Överlapp",
+    "en": "Overlap"
+  },
+  "Insättningsväg": {
+    "sv": "Insättningsväg",
+    "en": "Insertion path"
+  },
+  "Förhandsvisa i 3D": {
+    "sv": "Förhandsvisa i 3D",
+    "en": "Preview in 3D"
+  },
+  "Använd valt förslag": {
+    "sv": "Använd valt förslag",
+    "en": "Apply selected proposal"
+  },
+  "Inställningarna ändrades. Hitta nya monteringsförslag.": {
+    "sv": "Inställningarna ändrades. Hitta nya monteringsförslag.",
+    "en": "Settings changed. Find new proposals."
+  },
+  "Kontrollerar runda ytor och insättningsvägar…": {
+    "sv": "Kontrollerar runda ytor och insättningsvägar…",
+    "en": "Checking circular surfaces and insertion paths…"
+  },
+  "Testar ytpar {0} av {1}…": {
+    "sv": "Testar ytpar {0} av {1}…",
+    "en": "Testing surface pair {0} of {1}…"
+  },
+  "Sökning avbruten. Inget resultat används.": {
+    "sv": "Sökning avbruten. Inget resultat används.",
+    "en": "Search canceled. No result applied."
+  },
+  "Hittade {0} runda ytor på rörlig del, {1} på fast del. {2} kandidater testade (högst 12 ytpar). ": {
+    "sv": "Hittade {0} runda ytor på rörlig del, {1} på fast del. {2} kandidater testade (högst 12 ytpar). ",
+    "en": "Found {0} circular surfaces on moving part, {1} on fixed part. {2} candidates tested (max 12 pairs). "
+  },
+  "Välj en rad nedan.": {
+    "sv": "Välj en rad nedan.",
+    "en": "Select a row below."
+  },
+  "Inga passande ytpar inom angivna gränser. D-formade eller ofullständiga ytor kan inte identifieras ännu.": {
+    "sv": "Inga passande ytpar inom angivna gränser. D-formade eller ofullständiga ytor kan inte identifieras ännu.",
+    "en": "No matching surface pairs within the limits. D-shaped or incomplete surfaces cannot yet be identified."
+  },
+  "Fri, spel OK": {
+    "sv": "Fri, spel OK",
+    "en": "Free, clearance OK"
+  },
+  "Fri, litet spel": {
+    "sv": "Fri, litet spel",
+    "en": "Free, low clearance"
+  },
+  "Slutkollision": {
+    "sv": "Slutkollision",
+    "en": "Final collision"
+  },
+  "Ej verifierad väg": {
+    "sv": "Ej verifierad väg",
+    "en": "Unverified path"
+  },
+  "{0:.3f} mm": {
+    "sv": "{0:.3f} mm",
+    "en": "{0:.3f} mm"
+  },
+  "{0:.6f} mm³": {
+    "sv": "{0:.6f} mm³",
+    "en": "{0:.6f} mm³"
+  },
+  "Analysen avbröts: ": {
+    "sv": "Analysen avbröts: ",
+    "en": "Analysis aborted: "
+  },
+  "inga": {
+    "sv": "inga",
+    "en": "none"
+  },
+  "Beräknad diameterdifferens: {0:.3f} mm. Konservativt minsta diametralt spel: {1:.3f} mm.\nAxialt ingrepp: {2:.3f} mm. Förskjutning längs axeln: {3:+.3f} mm. Vänd: {4}. Vridning: {5:g}°.\nKollision i slutläge: {6:.6f} mm³ ({7}). Insättning längs den fasta ytans axel: {8}.\nMätsteg {9:g} mm, endast raka rörelser. Kontroll mellan mätpunkterna och verkliga utskriftstoleranser ingår inte.": {
+    "sv": "Beräknad diameterdifferens: {0:.3f} mm. Konservativt minsta diametralt spel: {1:.3f} mm.\nAxialt ingrepp: {2:.3f} mm. Förskjutning längs axeln: {3:+.3f} mm. Vänd: {4}. Vridning: {5:g}°.\nKollision i slutläge: {6:.6f} mm³ ({7}). Insättning längs den fasta ytans axel: {8}.\nMätsteg {9:g} mm, endast raka rörelser. Kontroll mellan mätpunkterna och verkliga utskriftstoleranser ingår inte.",
+    "en": "Calculated diameter difference: {0:.3f} mm. Conservative minimum diametral clearance: {1:.3f} mm.\nAxial engagement: {2:.3f} mm. Offset along axis: {3:+.3f} mm. Flipped: {4}. Twist: {5:g}°.\nCollision in final position: {6:.6f} mm³ ({7}). Insertion along fixed surface axis: {8}.\nSample step {9:g} mm, straight motion only. Checks between samples and actual print tolerances are not included."
+  },
+  "nej": {
+    "sv": "nej",
+    "en": "no"
+  },
+  "Förhandsvisning avbruten": {
+    "sv": "Förhandsvisning avbruten",
+    "en": "Preview aborted"
+  },
+  "Monteringsordning – flera delar": {
+    "sv": "Monteringsordning – flera delar",
+    "en": "Assembly order – multiple parts"
+  },
+  "Välj basdelen som redan sitter fast. Övriga delar behandlas som om de ligger utanför monteringen tills deras tur kommer. Programmet provar runda axel/hål-par och kontrollerar raka insättningsvägar mot redan monterade delar.": {
+    "sv": "Välj basdelen som redan sitter fast. Övriga delar behandlas som om de ligger utanför monteringen tills deras tur kommer. Programmet provar runda axel/hål-par och kontrollerar raka insättningsvägar mot redan monterade delar.",
+    "en": "Choose the base part that is already fixed. Other parts are treated as outside the assembly until their turn. The program tests circular shaft/hole pairs and straight insertion paths against installed parts."
+  },
+  "Fast basdel": {
+    "sv": "Fast basdel",
+    "en": "Fixed base part"
+  },
+  "Mätsteg": {
+    "sv": "Mätsteg",
+    "en": "Sample step"
+  },
+  "Hitta monteringsordning": {
+    "sv": "Hitta monteringsordning",
+    "en": "Find assembly order"
+  },
+  "Inga delar flyttas utan ditt godkännande. Högst 8 delar och 36 referenskontroller per sökning.": {
+    "sv": "Inga delar flyttas utan ditt godkännande. Högst 8 delar och 36 referenskontroller per sökning.",
+    "en": "No parts moved without your approval. Max 8 parts and 36 reference checks per search."
+  },
+  "Steg": {
+    "sv": "Steg",
+    "en": "Step"
+  },
+  "Monteras mot": {
+    "sv": "Monteras mot",
+    "en": "Assemble against"
+  },
+  "Minsta spel": {
+    "sv": "Minsta spel",
+    "en": "Minimum clearance"
+  },
+  "En sökbegränsning eller ofullständig plan betyder inte att monteringen är omöjlig. Ingen mekanisk funktion eller utskriftstolerans garanteras.": {
+    "sv": "En sökbegränsning eller ofullständig plan betyder inte att monteringen är omöjlig. Ingen mekanisk funktion eller utskriftstolerans garanteras.",
+    "en": "A search limit or incomplete plan does not mean assembly is impossible. No mechanical function or print tolerance is guaranteed."
+  },
+  "Spela monteringsordning": {
+    "sv": "Spela monteringsordning",
+    "en": "Play assembly order"
+  },
+  "Montera direkt": {
+    "sv": "Montera direkt",
+    "en": "Assemble now"
+  },
+  "Hitta monteringsordning med de aktuella inställningarna.": {
+    "sv": "Hitta monteringsordning med de aktuella inställningarna.",
+    "en": "Find assembly order with current settings."
+  },
+  "Hittar monteringsordning…": {
+    "sv": "Hittar monteringsordning…",
+    "en": "Finding assembly order…"
+  },
+  "Undersöker monteringsordning ({0}/{1} referenskontroller)…": {
+    "sv": "Undersöker monteringsordning ({0}/{1} referenskontroller)…",
+    "en": "Exploring assembly order ({0}/{1} reference checks)…"
+  },
+  "Sökning avbruten. Inga delar flyttades.": {
+    "sv": "Sökning avbruten. Inga delar flyttades.",
+    "en": "Search canceled. No parts moved."
+  },
+  "Bas": {
+    "sv": "Bas",
+    "en": "Base"
+  },
+  "Fast": {
+    "sv": "Fast",
+    "en": "Fixed"
+  },
+  "{0:.2f} mm / {1} mätpunkter": {
+    "sv": "{0:.2f} mm / {1} mätpunkter",
+    "en": "{0:.2f} mm / {1} samples"
+  },
+  "Komplett förslag": {
+    "sv": "Komplett förslag",
+    "en": "Complete proposal"
+  },
+  "OFULLSTÄNDIG PLAN – inga automatiska förändringar": {
+    "sv": "OFULLSTÄNDIG PLAN – inga automatiska förändringar",
+    "en": "INCOMPLETE PLAN – no automatic changes"
+  },
+  "{0}: {1}/{2} delar, {3} referenskontroller.": {
+    "sv": "{0}: {1}/{2} delar, {3} referenskontroller.",
+    "en": "{0}: {1}/{2} parts, {3} reference checks."
+  },
+  " Slutpositionen kontrollerad utan volymöverlapp.": {
+    "sv": " Slutpositionen kontrollerad utan volymöverlapp.",
+    "en": " Final position checked without volume overlap."
+  },
+  " Sökgräns nådd.": {
+    "sv": " Sökgräns nådd.",
+    "en": " Search limit reached."
+  },
+  " Återstår: ": {
+    "sv": " Återstår: ",
+    "en": " Remaining: "
+  },
+  "Sökning avbruten: ": {
+    "sv": "Sökning avbruten: ",
+    "en": "Search aborted: "
+  },
+  "För många trianglar för cylinderdetektering (max 250 000 per del).": {
+    "sv": "För många trianglar för cylinderdetektering (max 250 000 per del).",
+    "en": "Too many triangles for cylinder detection (max 250,000 per part)."
+  },
+  "{0} Ø{1:.3f} × {2:.3f} mm": {
+    "sv": "{0} Ø{1:.3f} × {2:.3f} mm",
+    "en": "{0} Ø{1:.3f} × {2:.3f} mm"
+  },
+  "Axelyta": {
+    "sv": "Axelyta",
+    "en": "Shaft surface"
+  },
+  "Hål": {
+    "sv": "Hål",
+    "en": "Hole"
+  },
+  "Kunde inte rikta in axeln.": {
+    "sv": "Kunde inte rikta in axeln.",
+    "en": "Could not align axis."
+  },
+  "Geometrimotorn kunde inte beräkna överlapp: ": {
+    "sv": "Geometrimotorn kunde inte beräkna överlapp: ",
+    "en": "Geometry engine could not calculate overlap: "
+  },
+  "Välj två olika delar.": {
+    "sv": "Välj två olika delar.",
+    "en": "Select two distinct parts."
+  },
+  "Sökning avbruten.": {
+    "sv": "Sökning avbruten.",
+    "en": "Search canceled."
+  },
+  "Ogiltigt spel eller mätsteg.": {
+    "sv": "Ogiltigt spel eller mätsteg.",
+    "en": "Invalid clearance or sample step."
+  },
+  "Välj en fast basdel och importera 2–8 delar.": {
+    "sv": "Välj en fast basdel och importera 2–8 delar.",
+    "en": "Select a fixed base and import 2–8 parts."
+  },
+  "Slutkontrollen hittade överlapp. Planen används inte.": {
+    "sv": "Slutkontrollen hittade överlapp. Planen används inte.",
+    "en": "Final check found overlap. Plan not applied."
+  },
+  "Ogiltig axel, centrum eller utväxling.": {
+    "sv": "Ogiltig axel, centrum eller utväxling.",
+    "en": "Invalid axis, center or ratio."
+  },
+  "Ogiltiga rörelseinställningar.": {
+    "sv": "Ogiltiga rörelseinställningar.",
+    "en": "Invalid motion settings."
+  },
+  "Välj minst en rörlig del.": {
+    "sv": "Välj minst en rörlig del.",
+    "en": "Select at least one moving part."
+  },
+  "För många mätpunkter. Minska antal varv eller öka vinkelsteget.": {
+    "sv": "För många mätpunkter. Minska antal varv eller öka vinkelsteget.",
+    "en": "Too many samples. Reduce revolutions or increase angle step."
+  },
+  "Ogiltigt val av delar.": {
+    "sv": "Ogiltigt val av delar.",
+    "en": "Invalid part selection."
+  },
+  "Ogiltig vinkel.": {
+    "sv": "Ogiltig vinkel.",
+    "en": "Invalid angle."
+  },
+  "Modellen måste vara en sluten, korrekt orienterad solid.": {
+    "sv": "Modellen måste vara en sluten, korrekt orienterad solid.",
+    "en": "Model must be a closed, correctly oriented solid."
+  },
+  "För många steg.": {
+    "sv": "För många steg.",
+    "en": "Too many steps."
+  },
+  "Empty mesh": {
+    "sv": "Tom modell",
+    "en": "Empty mesh"
+  },
+  "Axis must be nonzero": {
+    "sv": "Axeln får inte vara noll",
+    "en": "Axis must be nonzero"
+  },
+  "Steps must be 1–720": {
+    "sv": "Steg måste vara 1–720",
+    "en": "Steps must be 1–720"
+  },
+  "Invalid axis or step (0.05–2 mm)": {
+    "sv": "Ogiltig axel eller mätsteg (0,05–2 mm)",
+    "en": "Invalid axis or step (0.05–2 mm)"
+  },
+  "Too many samples; increase step": {
+    "sv": "För många mätpunkter; öka steget",
+    "en": "Too many samples; increase step"
+  },
+  "Use 2–8 parts and 1–2 moving hinges.": {
+    "sv": "Använd 2–8 delar och 1–2 rörliga gångjärn.",
+    "en": "Use 2–8 parts and 1–2 moving hinges."
+  },
+  "Invalid physics settings.": {
+    "sv": "Ogiltiga fysikinställningar.",
+    "en": "Invalid physics settings."
+  },
+  "Initial STL geometry overlaps; assemble without overlap first.": {
+    "sv": "STL-geometrin överlappar vid start; montera utan överlapp först.",
+    "en": "Initial STL geometry overlaps; assemble without overlap first."
+  },
+  "Invalid moving part.": {
+    "sv": "Ogiltig rörlig del.",
+    "en": "Invalid moving part."
+  },
+  "Invalid pivot.": {
+    "sv": "Ogiltigt rotationscentrum.",
+    "en": "Invalid pivot."
+  },
+  "Invalid hinge or torque.": {
+    "sv": "Ogiltigt gångjärn eller moment.",
+    "en": "Invalid hinge or torque."
+  },
+  "Numerical instability.": {
+    "sv": "Numerisk instabilitet.",
+    "en": "Numerical instability."
+  },
+  "MuJoCo reported a numerical warning; no result accepted.": {
+    "sv": "MuJoCo rapporterade en numerisk varning; inget resultat godtas.",
+    "en": "MuJoCo reported a numerical warning; no result accepted."
+  },
+  "Invalid beam parameters.": {
+    "sv": "Ogiltiga balkparametrar.",
+    "en": "Invalid beam parameters."
+  },
+  "Torsion is supported only for solid circular sections.": {
+    "sv": "Vridning stöds endast för massiva runda tvärsnitt.",
+    "en": "Torsion is supported only for solid circular sections."
+  },
+  "Invalid section.": {
+    "sv": "Ogiltigt tvärsnitt.",
+    "en": "Invalid section."
+  },
+  "Beam is too short/thick for this slender-beam model (L/max section ≥ 5).": {
+    "sv": "Balken är för kort/tjock för denna slanka balkmodell (L/max tvärsnitt ≥ 5).",
+    "en": "Beam is too short/thick for this slender-beam model (L/max section ≥ 5)."
+  },
+  "Fysiksimulering – kontakt och vridmoment": {
+    "sv": "Fysiksimulering – kontakt och vridmoment",
+    "en": "Physics simulation – contact and torque"
+  },
+  "MuJoCo: verklig numerisk stel-kroppsdynamik med konstanta moment, idealiska gångjärn och kontaktfriktion. Endast konvexa, slutna STL-delar. Ingen automatisk kugghjulskoppling i fysikläget.": {
+    "sv": "MuJoCo: verklig numerisk stel-kroppsdynamik med konstanta moment, idealiska gångjärn och kontaktfriktion. Endast konvexa, slutna STL-delar. Ingen automatisk kugghjulskoppling i fysikläget.",
+    "en": "MuJoCo: numerical rigid-body dynamics with constant torques, ideal hinges and contact friction. Closed convex STL parts only. No automatic gear coupling in physics mode."
+  },
+  "Drivande del": {
+    "sv": "Drivande del",
+    "en": "Driving part"
+  },
+  "Drivande axel": {
+    "sv": "Drivande axel",
+    "en": "Driving axis"
+  },
+  "Ingen – övriga delar fasta": {
+    "sv": "Ingen – övriga delar fasta",
+    "en": "None – other parts fixed"
+  },
+  "Passiv rörlig del (valfri)": {
+    "sv": "Passiv rörlig del (valfri)",
+    "en": "Passive moving part (optional)"
+  },
+  "Passiv axel": {
+    "sv": "Passiv axel",
+    "en": "Passive axis"
+  },
+  "Passivt rotationscentrum XYZ (mm)": {
+    "sv": "Passivt rotationscentrum XYZ (mm)",
+    "en": "Passive rotation center XYZ (mm)"
+  },
+  "Drivmoment (+/−)": {
+    "sv": "Drivmoment (+/−)",
+    "en": "Drive torque (+/−)"
+  },
+  "Torr lagerfriktion per axel": {
+    "sv": "Torr lagerfriktion per axel",
+    "en": "Dry bearing friction per hinge"
+  },
+  "Kontaktfriktion μ": {
+    "sv": "Kontaktfriktion μ",
+    "en": "Contact friction μ"
+  },
+  "Densitet (antagande)": {
+    "sv": "Densitet (antagande)",
+    "en": "Density (assumption)"
+  },
+  "Simulerad tid": {
+    "sv": "Simulerad tid",
+    "en": "Simulated duration"
+  },
+  "Tidssteg": {
+    "sv": "Tidssteg",
+    "en": "Time step"
+  },
+  "Använd geometrisk kollisionskontroll i stället.": {
+    "sv": "Använd geometrisk kollisionskontroll i stället.",
+    "en": "Use geometric collision checking instead."
+  },
+  "Fysiktest spärrat: konkava eller ogiltiga delar (solidens volym / konvext hölje):": {
+    "sv": "Fysiktest spärrat: konkava eller ogiltiga delar (solidens volym / konvext hölje):",
+    "en": "Physics test blocked: concave or invalid parts (solid volume / convex hull):"
+  },
+  "Importera 2–8 delar.": {
+    "sv": "Importera 2–8 delar.",
+    "en": "Import 2–8 parts."
+  },
+  "Kör fysiktest": {
+    "sv": "Kör fysiktest",
+    "en": "Run physics test"
+  },
+  "Efter testet: dra reglaget för att granska de beräknade positionerna i 3D.": {
+    "sv": "Efter testet: dra reglaget för att granska de beräknade positionerna i 3D.",
+    "en": "After the test: drag the slider to inspect computed positions in 3D."
+  },
+  "Beräknar…": {
+    "sv": "Beräknar…",
+    "en": "Calculating…"
+  },
+  "Kontaktmodellen och materialvärdena är inte kalibrerade för din utskrift. Tändernas ingrepp, elastisk deformation och brott ingår inte.": {
+    "sv": "Kontaktmodellen och materialvärdena är inte kalibrerade för din utskrift. Tändernas ingrepp, elastisk deformation och brott ingår inte.",
+    "en": "Contact model and material values are not calibrated for your print. Tooth engagement, elastic deformation and fracture are not included."
+  },
+  "Inställningar: drivmoment {0:g} Nmm; lagerfriktion {1:g} Nmm; μ {2:g}; densitet {3:g} kg/m³. Ingen gravitation.": {
+    "sv": "Inställningar: drivmoment {0:g} Nmm; lagerfriktion {1:g} Nmm; μ {2:g}; densitet {3:g} kg/m³. Ingen gravitation.",
+    "en": "Settings: drive torque {0:g} Nmm; bearing friction {1:g} Nmm; μ {2:g}; density {3:g} kg/m³. No gravity."
+  },
+  "Största numeriska inträngning: {0:.5g} mm (mjuk kontaktmodell).": {
+    "sv": "Största numeriska inträngning: {0:.5g} mm (mjuk kontaktmodell).",
+    "en": "Maximum numerical penetration: {0:.5g} mm (soft contact model)."
+  },
+  "{0}: slutvinkel {1:.3f}°, största absolutbelopp av reaktionsmoment {2:.6g} Nmm.": {
+    "sv": "{0}: slutvinkel {1:.3f}°, största absolutbelopp av reaktionsmoment {2:.6g} Nmm.",
+    "en": "{0}: final angle {1:.3f}°, maximum absolute reaction torque {2:.6g} Nmm."
+  },
+  "Kontaktsteg: {0}; största sammanlagda normalkraft: {1:.6g} N; tangentiell kraft: {2:.6g} N.": {
+    "sv": "Kontaktsteg: {0}; största sammanlagda normalkraft: {1:.6g} N; tangentiell kraft: {2:.6g} N.",
+    "en": "Contact steps: {0}; peak total normal force: {1:.6g} N; tangential force: {2:.6g} N."
+  },
+  "MuJoCo-version: {0}; {1} beräkningssteg, dt {2:g} s.": {
+    "sv": "MuJoCo-version: {0}; {1} beräkningssteg, dt {2:g} s.",
+    "en": "MuJoCo version: {0}; {1} computation steps, dt {2:g} s."
+  },
+  "Fysiktest klart – numeriskt resultat, inte ett godkännande.": {
+    "sv": "Fysiktest klart – numeriskt resultat, inte ett godkännande.",
+    "en": "Physics test complete – numerical result, not a pass certificate."
+  },
+  "Fysiktest avbrutet: ": {
+    "sv": "Fysiktest avbrutet: ",
+    "en": "Physics test aborted: "
+  },
+  "Tid {0:.4f} s | normalkraft {1:.5g} N | tangentiell kraft {2:.5g} N": {
+    "sv": "Tid {0:.4f} s | normalkraft {1:.5g} N | tangentiell kraft {2:.5g} N",
+    "en": "Time {0:.4f} s | normal force {1:.5g} N | tangential force {2:.5g} N"
+  },
+  "PLA – förenklad balk-FEM": {
+    "sv": "PLA – förenklad balk-FEM",
+    "en": "PLA – simplified beam FEM"
+  },
+  "Beräknar en ideal inspänd balk med linjär elastisk FEM, punktlast i fria änden och valfri axiallast. Rund massiv sektion kan även belastas med vridmoment. Ange verkliga sektionsmått; inte en 3D-FEM av STL.": {
+    "sv": "Beräknar en ideal inspänd balk med linjär elastisk FEM, punktlast i fria änden och valfri axiallast. Rund massiv sektion kan även belastas med vridmoment. Ange verkliga sektionsmått; inte en 3D-FEM av STL.",
+    "en": "Calculates an ideal cantilever using linear elastic FEM, a point load at the free end and optional axial load. Solid circular sections can also be loaded with torque. Enter real section measurements; not a 3D STL FEM."
+  },
+  "Rektangulär massiv": {
+    "sv": "Rektangulär massiv",
+    "en": "Solid rectangular"
+  },
+  "Rund massiv": {
+    "sv": "Rund massiv",
+    "en": "Solid circular"
+  },
+  "Tvärsnitt": {
+    "sv": "Tvärsnitt",
+    "en": "Cross-section"
+  },
+  "Fri längd": {
+    "sv": "Fri längd",
+    "en": "Free length"
+  },
+  "Bredd eller diameter": {
+    "sv": "Bredd eller diameter",
+    "en": "Width or diameter"
+  },
+  "Höjd (böjriktning)": {
+    "sv": "Höjd (böjriktning)",
+    "en": "Height (bending direction)"
+  },
+  "Elasticitetsmodul E (antagande)": {
+    "sv": "Elasticitetsmodul E (antagande)",
+    "en": "Young's modulus E (assumption)"
+  },
+  "Tillåten spänning (antagande)": {
+    "sv": "Tillåten spänning (antagande)",
+    "en": "Allowable stress (assumption)"
+  },
+  "Tvärlast vid änden": {
+    "sv": "Tvärlast vid änden",
+    "en": "Transverse tip load"
+  },
+  "Axiallast vid änden": {
+    "sv": "Axiallast vid änden",
+    "en": "Axial tip load"
+  },
+  "Vridmoment (endast rund)": {
+    "sv": "Vridmoment (endast rund)",
+    "en": "Torque (circular only)"
+  },
+  "PLA-exempel: E = 2500 MPa, spänningsgräns = 25 MPa, ν = 0,35 är valbara räkneantaganden, inte Bambu Lab A1 Mini- eller PLA-garantier. STL-mått föreslås från begränsningslådan. Justera eller använd en provstav.": {
+    "sv": "PLA-exempel: E = 2500 MPa, spänningsgräns = 25 MPa, ν = 0,35 är valbara räkneantaganden, inte Bambu Lab A1 Mini- eller PLA-garantier. STL-mått föreslås från begränsningslådan. Justera eller använd en provstav.",
+    "en": "PLA example: E = 2500 MPa, stress limit = 25 MPa, ν = 0.35 are editable calculation assumptions, not Bambu Lab A1 Mini or PLA guarantees. STL dimensions are suggested from bounding box. Adjust or use a test bar."
+  },
+  "Beräkna hållfasthet": {
+    "sv": "Beräkna hållfasthet",
+    "en": "Calculate strength"
+  },
+  "Ingen verifiering av lagerbindning, infill, spänningskoncentrationer, utmattning, knäckning eller brott. Kvoten är inte en certifierad säkerhetsfaktor.": {
+    "sv": "Ingen verifiering av lagerbindning, infill, spänningskoncentrationer, utmattning, knäckning eller brott. Kvoten är inte en certifierad säkerhetsfaktor.",
+    "en": "No verification of layer bonding, infill, stress concentrations, fatigue, buckling or fracture. Ratio is not a certified safety factor."
+  },
+  "Varning: stor nedböjning – linjär modell otillförlitlig.": {
+    "sv": "Varning: stor nedböjning – linjär modell otillförlitlig.",
+    "en": "Warning: large deflection – linear model unreliable."
+  },
+  "Liten beräknad nedböjning.": {
+    "sv": "Liten beräknad nedböjning.",
+    "en": "Small calculated deflection."
+  },
+  "Mått L/B/H: {0:g}/{1:g}/{2:g} mm; E {3:g} MPa; gräns {4:g} MPa; tvärlast {5:g} N; axiallast {6:g} N; moment {7:g} Nmm.": {
+    "sv": "Mått L/B/H: {0:g}/{1:g}/{2:g} mm; E {3:g} MPa; gräns {4:g} MPa; tvärlast {5:g} N; axiallast {6:g} N; moment {7:g} Nmm.",
+    "en": "Dimensions L/W/H: {0:g}/{1:g}/{2:g} mm; E {3:g} MPa; limit {4:g} MPa; transverse load {5:g} N; axial load {6:g} N; torque {7:g} Nmm."
+  },
+  "Inspänningsreaktion: {0:.5g} N; moment: {1:.5g} Nmm.": {
+    "sv": "Inspänningsreaktion: {0:.5g} N; moment: {1:.5g} Nmm.",
+    "en": "Support reaction: {0:.5g} N; moment: {1:.5g} Nmm."
+  },
+  "Kvot antagen gräns / spänning: {0:.4g}.": {
+    "sv": "Kvot antagen gräns / spänning: {0:.4g}.",
+    "en": "Assumed limit/stress ratio: {0:.4g}."
+  },
+  "Böjspänning: {0:.5g} MPa; konservativ kombinerad jämförelsespänning: {1:.5g} MPa.": {
+    "sv": "Böjspänning: {0:.5g} MPa; konservativ kombinerad jämförelsespänning: {1:.5g} MPa.",
+    "en": "Bending stress: {0:.5g} MPa; conservative combined equivalent stress: {1:.5g} MPa."
+  },
+  "Ändnedböjning: {0:.5g} mm; axiell längdändring: {1:.5g} mm; vridning: {2:.5g}°.": {
+    "sv": "Ändnedböjning: {0:.5g} mm; axiell längdändring: {1:.5g} mm; vridning: {2:.5g}°.",
+    "en": "Tip deflection: {0:.5g} mm; axial extension: {1:.5g} mm; twist: {2:.5g}°."
+  },
+  "Beräkning avbruten: ": {
+    "sv": "Beräkning avbruten: ",
+    "en": "Calculation aborted: "
+  },
+  "ja": {
+    "sv": "ja",
+    "en": "yes"
+  },
+  "12 balkelement – linjär elastisk uppskattning.": {
+    "sv": "12 balkelement – linjär elastisk uppskattning.",
+    "en": "12 beam elements – linear elastic estimate."
+  },
+  "Fysiktest (arm och hinder)": {
+    "sv": "Fysiktest (arm och hinder)",
+    "en": "Physics test (arm and obstacle)"
+  },
+  "Fysiksimulering": {
+    "sv": "Fysiksimulering",
+    "en": "Physics simulation"
+  },
+  "PLA-hållfasthet": {
+    "sv": "PLA-hållfasthet",
+    "en": "PLA strength"
+  },
+  "Test pågår": {
+    "sv": "Test pågår",
+    "en": "Test running"
+  },
+  "Test pausat": {
+    "sv": "Test pausat",
+    "en": "Test paused"
+  },
+  "Redo för nytt test": {
+    "sv": "Redo för nytt test",
+    "en": "Ready for a new test"
+  },
+  "Fysikexempel: välj första delen och kör Fysiksimulering med standardvärden.": {
+    "sv": "Fysikexempel: välj första delen och kör Fysiksimulering med standardvärden.",
+    "en": "Physics example: select the first part and run Physics simulation with defaults."
+  },
+  "Kronhjul (V8.1)": {
+    "sv": "Kronhjul (V8.1)",
+    "en": "Crown gear (V8.1)"
+  },
+  "Kronhjulet är en tidigare STL-modell. Den kan granskas geometriskt, men konkav tandkontakt stöds inte i fysikläget.": {
+    "sv": "Kronhjulet är en tidigare STL-modell. Den kan granskas geometriskt, men konkav tandkontakt stöds inte i fysikläget.",
+    "en": "The crown gear is an earlier STL model. It can be inspected geometrically, but concave tooth contact is not supported in physics mode."
+  },
+  "Svenska": {
+    "sv": "Svenska",
+    "en": "Swedish"
+  },
+  "Engelska": {
+    "sv": "Engelska",
+    "en": "English"
+  },
+  "Språk": {
+    "sv": "Språk",
+    "en": "Language"
+  },
+  "Storlek XYZ (mm)": {
+    "sv": "Storlek XYZ (mm)",
+    "en": "Size XYZ (mm)"
+  },
+  "Sluten modell": {
+    "sv": "Sluten modell",
+    "en": "Watertight"
+  },
+  "Konsekventa normaler": {
+    "sv": "Konsekventa normaler",
+    "en": "Consistent winding"
+  },
+  "Trianglar": {
+    "sv": "Trianglar",
+    "en": "Triangles"
+  },
+  "Ingen del vald": {
+    "sv": "Ingen del vald",
+    "en": "No part selected"
+  },
+  "Beräkning klar": {
+    "sv": "Beräkning klar",
+    "en": "Calculation complete"
+  },
+  "Testhistorik sparar resultat på det språk som var aktivt när testet kördes.": {
+    "sv": "Testhistorik sparar resultat på det språk som var aktivt när testet kördes.",
+    "en": "Test history preserves results in the language active when the test was run."
+  },
+  "Automatiskt förslag ifyllt: kontrollera utväxling och axlar innan Starta test.": {
+    "sv": "Automatiskt förslag ifyllt: kontrollera utväxling och axlar innan Starta test.",
+    "en": "Automatic proposal filled in: verify ratios and axes before Start test."
+  },
+  "Numeriskt resultat": {
+    "sv": "Numeriskt resultat",
+    "en": "Numerical result"
+  },
+  "Non-convex or invalid STL: ": {
+    "sv": "Konkav eller ogiltig STL: ",
+    "en": "Non-convex or invalid STL: "
+  },
+  ". Convex collision would erase details.": {
+    "sv": ". Konvex kontakt skulle ta bort detaljer.",
+    "en": ". Convex collision would erase details."
+  },
+  "Test klart": {
+    "sv": "Test klart",
+    "en": "Test complete"
+  },
+  "Öppna fysikexemplet eller importera minst två delar.": {
+    "sv": "Öppna fysikexemplet eller importera minst två delar.",
+    "en": "Open the physics example or import at least two parts."
+  },
+  "Kunde inte öppna analysen": {
+    "sv": "Kunde inte öppna analysen",
+    "en": "Could not open analysis"
+  },
+  "Stel-kroppsdynamik": {
+    "sv": "Stel-kroppsdynamik",
+    "en": "Rigid-body dynamics"
+  },
+  "Fysiktest klart. Se Testhistorik.": {
+    "sv": "Fysiktest klart. Se Testhistorik.",
+    "en": "Physics test complete. See Test history."
+  },
+  "Hållfasthetsberäkning klar. Se Testhistorik.": {
+    "sv": "Hållfasthetsberäkning klar. Se Testhistorik.",
+    "en": "Strength calculation complete. See Test history."
+  },
+  "Ja": {
+    "sv": "Ja",
+    "en": "Yes"
+  },
+  "Nej": {
+    "sv": "Nej",
+    "en": "No"
+  },
+  "Rotationstest: välj första kugghjulet. Kandidatutväxlingar fylls i automatiskt; kontrollera dem innan Starta test.": {
+    "sv": "Rotationstest: välj första kugghjulet. Kandidatutväxlingar fylls i automatiskt; kontrollera dem innan Starta test.",
+    "en": "Rotation test: select the first gear. Candidate ratios are filled in automatically; verify them before Start test."
+  },
+  "Värden från tidigare test visas på testspråket.": {
+    "sv": "Värden från tidigare test visas på testspråket.",
+    "en": "Previous results are displayed in the language used for that test."
+  },
+  "Fast viskös dämpning 1e-8 Nm·s/rad.": {
+    "sv": "Fast viskös dämpning 1e-8 Nm·s/rad.",
+    "en": "Fixed viscous damping 1e-8 Nm·s/rad."
+  },
+  "Projekt": {
+    "sv": "Projekt",
+    "en": "Project"
+  },
+  "Simulering": {
+    "sv": "Simulering",
+    "en": "Simulation"
+  },
+  "Hållfasthet": {
+    "sv": "Hållfasthet",
+    "en": "Strength"
+  },
+  "Exempel": {
+    "sv": "Exempel",
+    "en": "Examples"
+  },
+  "Fler monteringsverktyg…": {
+    "sv": "Fler monteringsverktyg…",
+    "en": "More assembly tools…"
+  },
+  "Fler analysverktyg…": {
+    "sv": "Fler analysverktyg…",
+    "en": "More analysis tools…"
+  },
+  "Tandkontakt (2 delar, beta)": {
+    "sv": "Tandkontakt (2 delar, beta)",
+    "en": "Tooth contact (2 parts, beta)"
+  },
+  "Tandkontakt: två förenklade testkugghjul. Öppna Fysiksimulering, välj första som drivande och andra som passiv. Exemplet är inte en utskriftsmodell.": {
+    "sv": "Tandkontakt: två förenklade testkugghjul. Öppna Fysiksimulering, välj första som drivande och andra som passiv. Exemplet är inte en utskriftsmodell.",
+    "en": "Tooth contact: two simplified test gears. Open Physics simulation, select the first as driver and second as passive. This example is not a print design."
+  },
+  "MuJoCo: stel-kroppsdynamik med kontakt, friktion och vridmoment. Konvexa delar och enkla raka Z-profiler stöds. Tandkontakt är experimentell; ingen föreskriven utväxling.": {
+    "sv": "MuJoCo: stel-kroppsdynamik med kontakt, friktion och vridmoment. Konvexa delar och enkla raka Z-profiler stöds. Tandkontakt är experimentell; ingen föreskriven utväxling.",
+    "en": "MuJoCo: rigid-body dynamics with contact, friction and torque. Convex parts and simple straight Z profiles are supported. Tooth contact is experimental; no prescribed ratio."
+  },
+  "Fysiktest spärrat: geometrin stöds inte.": {
+    "sv": "Fysiktest spärrat: geometrin stöds inte.",
+    "en": "Physics blocked: unsupported geometry."
+  },
+  "Kontaktkroppar per del: {0}.": {
+    "sv": "Kontaktkroppar per del: {0}.",
+    "en": "Collision bodies per part: {0}."
+  },
+  "Kontaktmodellen är inte kalibrerad. Delgränser kan påverka krafterna. Elastisk deformation, slitage och brott ingår inte.": {
+    "sv": "Kontaktmodellen är inte kalibrerad. Delgränser kan påverka krafterna. Elastisk deformation, slitage och brott ingår inte.",
+    "en": "Contact model is not calibrated. Piece boundaries can affect forces. Elastic deformation, wear and failure are not included."
+  },
+  "Too many collision pieces.": {
+    "sv": "För många kontaktkroppar.",
+    "en": "Too many collision pieces."
+  },
+  "Invalid closed solid": {
+    "sv": "Ogiltig sluten solid",
+    "en": "Invalid closed solid"
+  },
+  "Not a two-plane Z extrusion": {
+    "sv": "Inte en rak Z-profil med två ändplan",
+    "en": "Not a two-plane Z extrusion"
+  },
+  "End profiles differ": {
+    "sv": "Ändprofilerna skiljer sig",
+    "en": "End profiles differ"
+  },
+  "Missing end faces": {
+    "sv": "Ändytor saknas",
+    "en": "Missing end faces"
+  },
+  "Nonmanifold profile": {
+    "sv": "Ogiltig profiltopologi",
+    "en": "Nonmanifold profile"
+  },
+  "End boundaries differ": {
+    "sv": "Ändkonturerna skiljer sig",
+    "en": "End boundaries differ"
+  },
+  "Side walls are not vertical": {
+    "sv": "Sidoväggarna är inte vertikala",
+    "en": "Side walls are not vertical"
+  },
+  "Invalid boundary loops": {
+    "sv": "Ogiltiga konturslingor",
+    "en": "Invalid boundary loops"
+  },
+  "Open boundary": {
+    "sv": "Öppen kontur",
+    "en": "Open boundary"
+  },
+  "Degenerate cap triangle": {
+    "sv": "Degenererad ändtriangel",
+    "en": "Degenerate cap triangle"
+  },
+  "Cap volume mismatch": {
+    "sv": "Ändytornas volym stämmer inte",
+    "en": "Cap volume mismatch"
+  },
+  "Convex piece volume mismatch": {
+    "sv": "Kontaktkroppens volym stämmer inte",
+    "en": "Convex piece volume mismatch"
+  },
+  "Decomposition volume mismatch": {
+    "sv": "Uppdelningens volym stämmer inte",
+    "en": "Decomposition volume mismatch"
+  },
+  "Too many convex pieces ({0})": {
+    "sv": "För många konvexa delar ({0})",
+    "en": "Too many convex pieces ({0})"
+  },
+  "Inställningar": {
+    "sv": "Inställningar",
+    "en": "Settings"
+  },
+  "Spela": {
+    "sv": "Spela",
+    "en": "Play"
+  },
+  "Från början": {
+    "sv": "Från början",
+    "en": "From start"
+  },
+  "Avancerad konkav geometri (experimentell)": {
+    "sv": "Avancerad konkav geometri (experimentell)",
+    "en": "Advanced concave geometry (experimental)"
+  },
+  "MuJoCo: kontakt, friktion och moment. Avancerad kontaktgeometri är en yttre approximation, inte verifierad passform.": {
+    "sv": "MuJoCo: kontakt, friktion och moment. Avancerad kontaktgeometri är en yttre approximation, inte verifierad passform.",
+    "en": "MuJoCo: contact, friction and torque. Advanced collision geometry is an outer approximation, not verified fit."
+  },
+  "Tillagd kontaktvolym per del (mm³): {0}.": {
+    "sv": "Tillagd kontaktvolym per del (mm³): {0}.",
+    "en": "Added collision volume per part (mm³): {0}."
+  },
+  "Kronhjul mot provhinder": {
+    "sv": "Kronhjul mot provhinder",
+    "en": "Crown gear against test obstacle"
+  },
+  "Kronhjul V8.1 med fast provhinder. Detta är inte motorns pinjong. Öppna Fysiksimulering och använd avancerad geometri.": {
+    "sv": "Kronhjul V8.1 med fast provhinder. Detta är inte motorns pinjong. Öppna Fysiksimulering och använd avancerad geometri.",
+    "en": "V8.1 crown gear with fixed test obstacle. This is not the motor pinion. Open Physics simulation and use advanced geometry."
+  },
+  "Compound partition failed.": {
+    "sv": "Uppdelningen av konkav geometri misslyckades.",
+    "en": "Compound partition failed."
+  },
+  "Compound budget exceeded ({0} pieces; excess {1:.3f} mm³).": {
+    "sv": "Gränsen för kontaktkroppar överskreds ({0} delar; överskottsvolym {1:.3f} mm³).",
+    "en": "Compound budget exceeded ({0} pieces; excess {1:.3f} mm³)."
+  },
+  "Approximate collision geometry overlaps at start; no physics result.": {
+    "sv": "Approximerad kontaktgeometri överlappar vid start; inget fysikresultat.",
+    "en": "Approximate collision geometry overlaps at start; no physics result."
+  },
+  "Kronhjulet är en tidigare STL-modell. Välj Kronhjul mot provhinder för experimentell kontaktfysik.": {
+    "sv": "Kronhjulet är en tidigare STL-modell. Välj Kronhjul mot provhinder för experimentell kontaktfysik.",
+    "en": "The crown gear is an earlier STL model. Select Crown gear against test obstacle for experimental contact physics."
+  },
+  "Hastighet": {
+    "sv": "Hastighet",
+    "en": "Speed"
+  },
+  "Yttre approximation: överskottsvolymen är inte en gräns för lokalt spel. Kontakt och krafter kan avvika.": {
+    "sv": "Yttre approximation: överskottsvolymen är inte en gräns för lokalt spel. Kontakt och krafter kan avvika.",
+    "en": "Outer approximation: excess volume is not a bound on local clearance. Contact and forces may differ."
+  },
+  "EJ TESTAT": {
+    "sv": "EJ TESTAT",
+    "en": "NOT TESTED"
+  },
+  "UNDERKÄND MONTERING": {
+    "sv": "UNDERKÄND MONTERING",
+    "en": "ASSEMBLY FAILED"
+  },
+  "VARNING – kontroll behövs": {
+    "sv": "VARNING – kontroll behövs",
+    "en": "WARNING – review required"
+  },
+  "GODKÄND GEOMETRIKONTROLL": {
+    "sv": "GODKÄND GEOMETRIKONTROLL",
+    "en": "GEOMETRY CHECK PASSED"
+  },
+  "Ingen fysiksimulering genomförd.": {
+    "sv": "Ingen fysiksimulering genomförd.",
+    "en": "No physics simulation performed."
+  },
+  "Visa STL-överlapp vid visad mätpunkt": {
+    "sv": "Visa STL-överlapp vid visad mätpunkt",
+    "en": "Show STL overlap at displayed sample"
+  },
+  "Visa kontaktkrafter (N)": {
+    "sv": "Visa kontaktkrafter (N)",
+    "en": "Show contact forces (N)"
+  },
+  "{0} kollisionspar. Fysiktest blockerat. Åtgärda överlapp före utskrift.": {
+    "sv": "{0} kollisionspar. Fysiktest blockerat. Åtgärda överlapp före utskrift.",
+    "en": "{0} colliding pairs. Physics blocked. Resolve overlap before printing."
+  },
+  "Fysiktest blockerat – se detaljer.": {
+    "sv": "Fysiktest blockerat – se detaljer.",
+    "en": "Physics blocked – see details."
+  },
+  "Ingen startöverlapp i STL. Fysiktest ännu inte genomfört.": {
+    "sv": "Ingen startöverlapp i STL. Fysiktest ännu inte genomfört.",
+    "en": "No initial STL overlap. Physics not yet run."
+  },
+  "Fysiktest genomfört. Numeriskt resultat, ej verifierad funktion.": {
+    "sv": "Fysiktest genomfört. Numeriskt resultat, ej verifierad funktion.",
+    "en": "Physics run completed. Numerical result, function not verified."
+  },
+  "Fysiktest avbrutet – se detaljer.": {
+    "sv": "Fysiktest avbrutet – se detaljer.",
+    "en": "Physics aborted – see details."
+  },
+  "STL-överlapp i denna mätpunkt: {0}": {
+    "sv": "STL-överlapp i denna mätpunkt: {0}",
+    "en": "STL overlaps at this sample: {0}"
+  },
+  "STL-kontroll misslyckades vid denna mätpunkt.": {
+    "sv": "STL-kontroll misslyckades vid denna mätpunkt.",
+    "en": "STL check failed at this sample."
+  },
+  "Orange: beräknad kontaktkraft (N), relativ pillängd": {
+    "sv": "Orange: beräknad kontaktkraft (N), relativ pillängd",
+    "en": "Orange: calculated contact force (N), relative arrow length"
+  },
+  "Föreslå positionsjustering": {
+    "sv": "Föreslå positionsjustering",
+    "en": "Suggest pose adjustment"
+  },
+  "Välj en del att flytta. Övriga delar hålls fasta. Förslag testas endast i slutläget, inte under montering eller rörelse.": {
+    "sv": "Välj en del att flytta. Övriga delar hålls fasta. Förslag testas endast i slutläget, inte under montering eller rörelse.",
+    "en": "Select one part to move. All others stay fixed. Suggestions are checked at the final pose only, not during assembly or motion."
+  },
+  "Sök förbättring (±2 mm / ±15°)": {
+    "sv": "Sök förbättring (±2 mm / ±15°)",
+    "en": "Search improvement (±2 mm / ±15°)"
+  },
+  "Inget förslag beräknat.": {
+    "sv": "Inget förslag beräknat.",
+    "en": "No suggestion calculated."
+  },
+  "Förhandsvisa": {
+    "sv": "Förhandsvisa",
+    "en": "Preview"
+  },
+  "Använd förslag": {
+    "sv": "Använd förslag",
+    "en": "Apply suggestion"
+  },
+  "{0} {1} {2:+g} {3} | {4} par | {5:.6f} mm³": {
+    "sv": "{0} {1} {2:+g} {3} | {4} par | {5:.6f} mm³",
+    "en": "{0} {1} {2:+g} {3} | {4} pairs | {5:.6f} mm³"
+  },
+  "Flytta": {
+    "sv": "Flytta",
+    "en": "Move"
+  },
+  "Rotera": {
+    "sv": "Rotera",
+    "en": "Rotate"
+  },
+  "Förslag hittade: {0}. Ingen ny eller ökad parvis överlapp. Kontrollera avsedd funktion.": {
+    "sv": "Förslag hittade: {0}. Ingen ny eller ökad parvis överlapp. Kontrollera avsedd funktion.",
+    "en": "Suggestions found: {0}. No new or increased pairwise overlap. Check intended function."
+  },
+  "Ingen förbättring hittades inom sökgränserna. Ändra modellen eller välj en annan del.": {
+    "sv": "Ingen förbättring hittades inom sökgränserna. Ändra modellen eller välj en annan del.",
+    "en": "No improvement found within search bounds. Modify the model or select another part."
+  },
+  "Förhandsvisning: {0} kvarvarande kollisionspar. Ingen verifierad montering eller funktion.": {
+    "sv": "Förhandsvisning: {0} kvarvarande kollisionspar. Ingen verifierad montering eller funktion.",
+    "en": "Preview: {0} remaining collision pairs. Assembly or function not verified."
+  },
+  "Ändra endast delens position? Förslaget kan fortfarande ha kvarvarande kollisioner.": {
+    "sv": "Ändra endast delens position? Förslaget kan fortfarande ha kvarvarande kollisioner.",
+    "en": "Change only the part pose? The suggestion may still have remaining collisions."
+  },
+  "Positionsförslag använt. {0} kvarvarande kollisionspar. Kontrollera avsedd funktion.": {
+    "sv": "Positionsförslag använt. {0} kvarvarande kollisionspar. Kontrollera avsedd funktion.",
+    "en": "Pose suggestion applied. {0} remaining collision pairs. Check intended function."
+  },
+  "Kronhjul + pinjong (beta)": {
+    "sv": "Kronhjul + pinjong (beta)",
+    "en": "Crown gear + pinion (beta)"
+  },
+  "Kronhjul och syntetisk 10T-pinjong m0,5. Fysiktestet är experimentellt; inte en exakt motor eller utskriftsmodell.": {
+    "sv": "Kronhjul och syntetisk 10T-pinjong m0,5. Fysiktestet är experimentellt; inte en exakt motor eller utskriftsmodell.",
+    "en": "Crown and synthetic 10T m0.5 pinion. Physics test is experimental; not an exact motor or print design."
+  },
+  "Invalid pose search settings.": {
+    "sv": "Ogiltiga sökinställningar.",
+    "en": "Invalid pose search settings."
+  },
+  "Pose verification failed.": {
+    "sv": "Positionskontrollen misslyckades.",
+    "en": "Pose verification failed."
+  },
+  "Förbättra flera delar": {
+    "sv": "Förbättra flera delar",
+    "en": "Improve multiple parts"
+  },
+  "Kryssa i delarna som ska vara fasta. Övriga får flyttas en gång vardera (±2 mm eller ±15°). Sökningen bevarar inte automatiskt axelkopplingar eller funktion.": {
+    "sv": "Kryssa i delarna som ska vara fasta. Övriga får flyttas en gång vardera (±2 mm eller ±15°). Sökningen bevarar inte automatiskt axelkopplingar eller funktion.",
+    "en": "Select the parts that must stay fixed. Other parts may move once each (±2 mm or ±15°). The search does not automatically preserve joints or function."
+  },
+  "Sök förbättring för flera delar": {
+    "sv": "Sök förbättring för flera delar",
+    "en": "Search improvements for multiple parts"
+  },
+  "Visa före": {
+    "sv": "Visa före",
+    "en": "Show before"
+  },
+  "Visa efter": {
+    "sv": "Visa efter",
+    "en": "Show after"
+  },
+  "Välj minst en fast del.": {
+    "sv": "Välj minst en fast del.",
+    "en": "Select at least one fixed part."
+  },
+  "Ingen positionsändring hittades.": {
+    "sv": "Ingen positionsändring hittades.",
+    "en": "No position adjustment found."
+  },
+  "Tillämpa positionsändringar? Kontrollera funktion separat; återstående kollisioner kan finnas.": {
+    "sv": "Tillämpa positionsändringar? Kontrollera funktion separat; återstående kollisioner kan finnas.",
+    "en": "Apply position adjustments? Check function separately; collisions may remain."
+  },
+  "Före: {0} par, {1:.6f} mm³ | Efter: {2} par, {3:.6f} mm³": {
+    "sv": "Före: {0} par, {1:.6f} mm³ | Efter: {2} par, {3:.6f} mm³",
+    "en": "Before: {0} pairs, {1:.6f} mm³ | After: {2} pairs, {3:.6f} mm³"
+  },
+  "Inget volymöverlapp i detta slutläge. Kontrollera passform, insättningsväg och rörelse separat.": {
+    "sv": "Inget volymöverlapp i detta slutläge. Kontrollera passform, insättningsväg och rörelse separat.",
+    "en": "No volume overlap in this final pose. Check fit, insertion path and motion separately."
+  },
+  "Kvarvarande kollisioner – kontrollera konstruktionen i CAD:": {
+    "sv": "Kvarvarande kollisioner – kontrollera konstruktionen i CAD:",
+    "en": "Remaining collisions – review the design in CAD:"
+  },
+  "{0} / {1}: {2:.6f} mm³. Överlappets XYZ-utbredning: {3:.3f} × {4:.3f} × {5:.3f} mm.": {
+    "sv": "{0} / {1}: {2:.6f} mm³. Överlappets XYZ-utbredning: {3:.3f} × {4:.3f} × {5:.3f} mm.",
+    "en": "{0} / {1}: {2:.6f} mm³. Overlap XYZ extent: {3:.3f} × {4:.3f} × {5:.3f} mm."
+  },
+  "Om delarna måste behålla sitt läge: kontrollera hål, axeldiameter, anslag och tandluckor. Mät aktuell passning och överväg mer spel eller lokal omformning i CAD. XYZ-utbredningen är inte ett avverkningsmått. Ingen STL ändras.": {
+    "sv": "Om delarna måste behålla sitt läge: kontrollera hål, axeldiameter, anslag och tandluckor. Mät aktuell passning och överväg mer spel eller lokal omformning i CAD. XYZ-utbredningen är inte ett avverkningsmått. Ingen STL ändras.",
+    "en": "If parts must keep their pose: check holes, shaft diameter, shoulders and tooth gaps. Measure the fit and consider higher clearance or local redesign in CAD. XYZ extent is not a material-removal dimension. No STL is changed."
+  },
+  "{0}: {1} {2} {3:+g} {4}": {
+    "sv": "{0}: {1} {2} {3:+g} {4}",
+    "en": "{0}: {1} {2} {3:+g} {4}"
+  },
+  "Möjligt axel/hål-par: {0} Ø{1:.3f} mm → {2} Ø{3:.3f} mm; uppskattat diametralt spel {4:.3f} mm. Kontrollera måtten i CAD; välj provat spel för utskriften.": {
+    "sv": "Möjligt axel/hål-par: {0} Ø{1:.3f} mm → {2} Ø{3:.3f} mm; uppskattat diametralt spel {4:.3f} mm. Kontrollera måtten i CAD; välj provat spel för utskriften.",
+    "en": "Possible shaft/hole pair: {0} Ø{1:.3f} mm → {2} Ø{3:.3f} mm; estimated diametral clearance {4:.3f} mm. Check dimensions in CAD; choose tested print clearance."
+  },
+  "Kontakt: {0}/{1} mätsteg | Max numerisk inträngning: {2:.4f} mm": {
+    "sv": "Kontakt: {0}/{1} mätsteg | Max numerisk inträngning: {2:.4f} mm",
+    "en": "Contact: {0}/{1} steps | Max numerical penetration: {2:.4f} mm"
+  },
+  "Slutvinklar: {0}": {
+    "sv": "Slutvinklar: {0}",
+    "en": "Final angles: {0}"
+  }
+}

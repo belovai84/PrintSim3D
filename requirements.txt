@@ -1,0 +1,10 @@
+numpy
+scipy
+trimesh
+PySide6
+pyvista
+pyvistaqt
+vtk
+manifold3d
+
+mujoco==3.3.7

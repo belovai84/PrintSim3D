@@ -1,0 +1,9 @@
+QOpenGLWidget is not supported on this platform.
+This plugin does not support propagateSizeHints()
+QOpenGLWidget: Failed to create context
+QOpenGLWidget: Failed to create context
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+GUI smoke test passed: physics, FEM, live language, settings, automatic gear proposal, assembly dialogs and status.
